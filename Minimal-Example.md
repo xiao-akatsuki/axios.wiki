@@ -17,7 +17,7 @@ public void get(){
         
         try{
             Axios.get(url)
-				.then(response ->{
+		.then(response ->{
                 	System.out.println(response.getStatus());
                 	System.out.println(response.getStatusText());
                 	System.out.println(response.getHeaders());
