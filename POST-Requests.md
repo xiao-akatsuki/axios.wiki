@@ -1,24 +1,24 @@
-## Example
+*How to perform POST requests with Axios*
 
-> Performing a POST request
+## Exception
+
+*Performing a `POST` request*
 
 ```java
-public void test_post(){
-    String url = "http://localhost:8080/demo/base/remove";
-    try {
-        Axios.post(
-            url,
-            new Request().add("name","post Value"),
-            new Header().add("token","post token")
-        )
-        .then(response -> {
-            System.out.println(response.getStatus());
-            System.out.println(response.getStatusText());
-            System.out.println(response.getHeaders());
-            System.out.println(response.getData());
-        });
-    } catch (Exception e) {
-        e.printStackTrace();
-    }
-}
+Axios.post(
+	"demo/base/remove"
+).then(value ->{
+	System.out.println(value.getData());
+});
+```
+
+
+
+```java
+Axios.post(
+	url,
+	new Body().add("name", "xiaoXunYao"),
+).then(value ->{
+	System.out.println(value.getData());
+});
 ```
