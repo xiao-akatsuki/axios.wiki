@@ -8,7 +8,7 @@
 Axios.post(
 	"demo/base/remove"
 ).then(value ->{
-	System.out.println(value.getData());
+	System.out.println(value);
 });
 ```
 
@@ -19,6 +19,6 @@ Axios.post(
 	url,
 	new Body().add("name", "xiaoXunYao"),
 ).then(value ->{
-	System.out.println(value.getData());
+	System.out.println(value);
 });
 ```
